@@ -29,4 +29,17 @@
 ** How to pull data from git hub
 git pull https://github.com/polepall/mynewrepo
 
+** How to work with branches
+1. git checkout -b dev-branch
+2. echo new > newfile1
+3. echo new > newfile2
+4. git status
+5. git add *
+6. git commit -m "new dev branch"
+7. git push origin dev-branch
+8. git checkout master
+9. git merge dev-branch
+10. git status
+11. git push
+12. git branch -d dev-branch
 
