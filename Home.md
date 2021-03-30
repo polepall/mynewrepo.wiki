@@ -13,3 +13,20 @@
 11. git commit -m "Initial Commit"
 12. git remote add origin https://github.com/polepall/mynewrepo
 13. git push -u origin master 
+
+**How to clone a repository from github**
+1. git clone https://github.com/polepall/mynewrepo
+
+** How to modify files in git
+1. rm raju.txt
+2. echo bye > bye.txt
+3. git rm raju.txt
+4. git status
+5. git add *
+6. git commit -m "minor versions"
+7. git push origin master
+
+** How to pull data from git hub
+git pull https://github.com/polepall/mynewrepo
+
+
